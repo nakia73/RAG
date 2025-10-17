@@ -1,0 +1,7 @@
+{
+  "name": "Dify Chatbot Embed",
+  "description": "A simple web application to embed and display a Dify chatbot in the center of the page, styled with a modern interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
